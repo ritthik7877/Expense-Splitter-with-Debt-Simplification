@@ -193,8 +193,9 @@ resulting balance total remains exactly 0.00.
 docker compose up --build
 ```
 
-The app is available at <http://127.0.0.1:8000/>. SQLite data persists in the
-`splitsmart-data` Docker volume.
+Once the containers are running, the app is available at
+<http://127.0.0.1:8000/>. SQLite data persists in the `splitsmart-data` Docker
+volume.
 
 ## License
 
